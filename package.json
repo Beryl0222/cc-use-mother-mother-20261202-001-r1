@@ -1,0 +1,17 @@
+{
+  "name": "pianji-frame-matching",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.16.0 <23"},
+  "scripts": {
+    "build": "node ./node_modules/typescript/bin/tsc -p tsconfig.json",
+    "test": "npm run build && node --disable-warning=ExperimentalWarning --test dist/tests/*.test.js",
+    "start": "node --disable-warning=ExperimentalWarning dist/src/main.js",
+    "accept": "node --disable-warning=ExperimentalWarning dist/tests/accept.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.0",
+    "typescript": "5.9.3"
+  }
+}
